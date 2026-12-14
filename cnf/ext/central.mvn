@@ -128,10 +128,10 @@ org.bndtools:org.bndtools.templates.osgi:${bndversion}
 
 org.eclipse.fennec.emf:org.eclipse.fennec.emf.osgi.bnd.library.workspace:1.1.0-SNAPSHOT
 # Shared atlas configuration model (fennec.models): the mapping model extends its DataTransformation.
-org.eclipse.fennec.models:org.eclipse.fennec.atlas.configuration.model:1.0.0-SNAPSHOT
+org.eclipse.fennec.models:org.eclipse.fennec.atlas.configuration.model:0.1.0-SNAPSHOT
 
 # Generic mapping (emf.streaming#66): the model from fennec.models, engine, OCL and OSGi layer from emf.util.
-org.eclipse.fennec.models:org.eclipse.fennec.mapping.model:0.1.1-SNAPSHOT
+org.eclipse.fennec.models:org.eclipse.fennec.mapping.model:0.1.0-SNAPSHOT
 org.eclipse.fennec.util:org.eclipse.fennec.mapping:0.1.0-SNAPSHOT
 org.eclipse.fennec.util:org.eclipse.fennec.mapping.ocl:0.1.0-SNAPSHOT
 org.eclipse.fennec.util:org.eclipse.fennec.mapping.osgi:0.1.0-SNAPSHOT
